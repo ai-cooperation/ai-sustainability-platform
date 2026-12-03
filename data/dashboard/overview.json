@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:38:53.463956Z",
+  "updated_at": "2026-12-03T06:36:32.744902Z",
   "domains": {
     "energy": {
       "record_count": 5796,
@@ -12,31 +12,31 @@
       ],
       "kpis": {
         "shortwave_radiation": {
-          "latest": 7.0,
-          "mean": 153.89880952380952,
+          "latest": 2.0,
+          "mean": 156.3125,
           "min": 0.0,
           "max": 711.0,
           "count": 336
         },
         "direct_radiation": {
-          "latest": 2.0,
-          "mean": 110.27678571428571,
+          "latest": 1.0,
+          "mean": 112.77083333333333,
           "min": 0.0,
           "max": 619.0,
           "count": 336
         },
         "diffuse_radiation": {
-          "latest": 5.0,
-          "mean": 43.62202380952381,
+          "latest": 1.0,
+          "mean": 43.541666666666664,
           "min": 0.0,
           "max": 244.0,
           "count": 336
         },
         "temperature_2m": {
-          "latest": 22.7,
-          "mean": 21.513095238095236,
+          "latest": 21.3,
+          "mean": 21.834821428571427,
           "min": 14.1,
-          "max": 31.0,
+          "max": 30.6,
           "count": 336
         },
         "solar_radiation": {
@@ -54,10 +54,10 @@
           "count": 366
         },
         "intensity_forecast": {
-          "latest": 102.0,
-          "mean": 102.0,
-          "min": 102.0,
-          "max": 102.0,
+          "latest": 253.0,
+          "mean": 253.0,
+          "min": 253.0,
+          "max": 253.0,
           "count": 1
         },
         "DE_load_actual_entsoe_transparency": {
@@ -84,17 +84,16 @@
       }
     },
     "climate": {
-      "record_count": 12324,
+      "record_count": 12315,
       "sources": [
         "noaa_ghg",
         "open_meteo_climate",
-        "open_meteo_weather",
-        "world_bank_climate"
+        "open_meteo_weather"
       ],
       "kpis": {
         "precipitation": {
           "latest": 0.0,
-          "mean": 5.786696926119,
+          "mean": 5.786741865899693,
           "min": 0.0,
           "max": 578.23,
           "count": 11126
@@ -130,53 +129,54 @@
       }
     },
     "environment": {
-      "record_count": 268,
+      "record_count": 368,
       "sources": [
         "aqicn",
+        "epa_envirofacts",
         "open_meteo_air_quality",
         "openaq"
       ],
       "kpis": {
         "pm2_5": {
-          "latest": 51.3,
-          "mean": 26.086238532110098,
-          "min": 9.5,
-          "max": 67.8,
+          "latest": 46.4,
+          "mean": 30.444954128440372,
+          "min": 9.6,
+          "max": 62.6,
           "count": 109
         },
         "pm10": {
-          "latest": 50.0,
-          "mean": 30.869999999999997,
-          "min": 12.5,
-          "max": 69.8,
+          "latest": 14.0,
+          "mean": 34.52272727272727,
+          "min": 13.3,
+          "max": 68.9,
           "count": 110
         },
         "co": {
-          "latest": 9.1,
-          "mean": 651.1427272727274,
-          "min": 9.1,
-          "max": 2286.0,
+          "latest": 2.8,
+          "mean": 615.0127272727274,
+          "min": 2.8,
+          "max": 2013.0,
           "count": 110
         },
         "no2": {
-          "latest": 25.2,
-          "mean": 35.61636363636364,
-          "min": 4.9,
-          "max": 60.8,
+          "latest": 4.6,
+          "mean": 37.63090909090909,
+          "min": 4.6,
+          "max": 67.1,
           "count": 110
         },
         "o3": {
-          "latest": 2.1,
-          "mean": 44.38272727272727,
-          "min": 2.1,
-          "max": 96.0,
+          "latest": 25.2,
+          "mean": 42.46545454545454,
+          "min": 14.0,
+          "max": 95.0,
           "count": 110
         },
         "aqi": {
-          "latest": 78.0,
-          "mean": 47.91818181818182,
-          "min": 29.0,
-          "max": 78.0,
+          "latest": 25.0,
+          "mean": 50.03636363636364,
+          "min": 25.0,
+          "max": 66.0,
           "count": 110
         }
       }
