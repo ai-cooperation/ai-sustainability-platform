@@ -1,44 +1,15 @@
 {
-  "updated_at": "2026-12-04T14:31:14.109158Z",
+  "updated_at": "2026-12-05T15:21:27.428576Z",
   "domains": {
     "energy": {
-      "record_count": 5796,
+      "record_count": 5460,
       "sources": [
         "carbon_intensity_uk",
         "eia",
         "nasa_power",
-        "open_meteo_solar",
         "open_power_system"
       ],
       "kpis": {
-        "shortwave_radiation": {
-          "latest": 3.0,
-          "mean": 153.78869047619048,
-          "min": -1.0,
-          "max": 711.0,
-          "count": 336
-        },
-        "direct_radiation": {
-          "latest": 0.0,
-          "mean": 110.61011904761905,
-          "min": 0.0,
-          "max": 619.0,
-          "count": 336
-        },
-        "diffuse_radiation": {
-          "latest": 3.0,
-          "mean": 43.18452380952381,
-          "min": 0.0,
-          "max": 235.0,
-          "count": 336
-        },
-        "temperature_2m": {
-          "latest": 20.6,
-          "mean": 22.0875,
-          "min": 14.1,
-          "max": 30.9,
-          "count": 336
-        },
         "solar_radiation": {
           "latest": 3.0979,
           "mean": 3.749758196721312,
@@ -54,10 +25,10 @@
           "count": 366
         },
         "intensity_forecast": {
-          "latest": 233.0,
-          "mean": 233.0,
-          "min": 233.0,
-          "max": 233.0,
+          "latest": 229.0,
+          "mean": 229.0,
+          "min": 229.0,
+          "max": 229.0,
           "count": 1
         },
         "DE_load_actual_entsoe_transparency": {
@@ -84,21 +55,13 @@
       }
     },
     "climate": {
-      "record_count": 12324,
+      "record_count": 12156,
       "sources": [
         "noaa_ghg",
         "open_meteo_climate",
-        "open_meteo_weather",
         "world_bank_climate"
       ],
       "kpis": {
-        "precipitation": {
-          "latest": 0.0,
-          "mean": 5.787263167355743,
-          "min": 0.0,
-          "max": 578.23,
-          "count": 11126
-        },
         "temperature_max": {
           "latest": 17.7,
           "mean": 25.596915495528382,
@@ -111,6 +74,13 @@
           "mean": 21.133208614710714,
           "min": 4.7,
           "max": 30.4,
+          "count": 10958
+        },
+        "precipitation": {
+          "latest": 0.0,
+          "mean": 5.875250045628765,
+          "min": 0.0,
+          "max": 578.23,
           "count": 10958
         },
         "co2_ppm": {
@@ -139,45 +109,45 @@
       ],
       "kpis": {
         "pm2_5": {
-          "latest": 46.9,
-          "mean": 36.67272727272727,
-          "min": 6.3,
-          "max": 72.9,
+          "latest": 9.5,
+          "mean": 32.896694214876035,
+          "min": 8.0,
+          "max": 72.6,
           "count": 121
         },
         "pm10": {
-          "latest": 68.0,
-          "mean": 40.442622950819676,
-          "min": 8.7,
-          "max": 75.2,
+          "latest": 20.0,
+          "mean": 36.97295081967213,
+          "min": 11.4,
+          "max": 77.5,
           "count": 122
         },
         "co": {
-          "latest": 6.4,
-          "mean": 731.0385245901639,
-          "min": 6.4,
-          "max": 2162.0,
+          "latest": 4.6,
+          "mean": 725.3352459016394,
+          "min": 4.6,
+          "max": 1980.0,
           "count": 122
         },
         "no2": {
-          "latest": 26.1,
-          "mean": 45.04098360655738,
-          "min": 6.5,
-          "max": 67.2,
+          "latest": 10.6,
+          "mean": 43.48934426229509,
+          "min": 6.2,
+          "max": 66.9,
           "count": 122
         },
         "o3": {
-          "latest": 5.3,
-          "mean": 29.412295081967216,
-          "min": 5.3,
-          "max": 79.0,
+          "latest": 15.5,
+          "mean": 30.741803278688526,
+          "min": 11.0,
+          "max": 72.0,
           "count": 122
         },
         "aqi": {
-          "latest": 152.0,
-          "mean": 55.204918032786885,
-          "min": 24.0,
-          "max": 152.0,
+          "latest": 61.0,
+          "mean": 52.36065573770492,
+          "min": 26.0,
+          "max": 71.0,
           "count": 122
         }
       }
