@@ -1,8 +1,8 @@
 {
   "domain": "carbon",
-  "updated_at": "2026-12-29T14:44:21.824287Z",
+  "updated_at": "2026-12-30T13:52:54.884090Z",
   "record_count": 60648,
-  "file": "carbon_2026-12-29.parquet",
+  "file": "carbon_2026-12-30.parquet",
   "sources": [
     "climate_watch",
     "owid_carbon"
