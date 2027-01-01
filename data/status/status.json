@@ -1,161 +1,161 @@
 {
-  "checked_at": "2026-12-31T23:01:03Z",
+  "checked_at": "2027-01-01T04:53:18Z",
   "total": 31,
-  "healthy": 23,
+  "healthy": 20,
   "degraded": 0,
-  "down": 8,
+  "down": 11,
   "apis": [
     {
       "id": "open_meteo_solar",
       "domain": "energy",
       "status": "healthy",
-      "latency_ms": 74,
+      "latency_ms": 184,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:05Z"
+      "checked_at": "2027-01-01T04:52:05Z"
     },
     {
       "id": "nasa_power",
       "domain": "energy",
       "status": "healthy",
-      "latency_ms": 237,
+      "latency_ms": 431,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:05Z"
+      "checked_at": "2027-01-01T04:52:05Z"
     },
     {
       "id": "carbon_intensity_uk",
       "domain": "energy",
       "status": "healthy",
-      "latency_ms": 453,
+      "latency_ms": 476,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:05Z"
+      "checked_at": "2027-01-01T04:52:06Z"
     },
     {
       "id": "open_power_system",
       "domain": "energy",
       "status": "healthy",
-      "latency_ms": 872,
+      "latency_ms": 638,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:06Z"
+      "checked_at": "2027-01-01T04:52:06Z"
     },
     {
       "id": "eia",
       "domain": "energy",
       "status": "healthy",
-      "latency_ms": 182,
+      "latency_ms": 514,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:07Z"
+      "checked_at": "2027-01-01T04:52:07Z"
     },
     {
       "id": "electricity_maps",
       "domain": "energy",
       "status": "down",
-      "latency_ms": 431,
+      "latency_ms": 468,
       "message": "Electricity Maps API request failed: 401 Client Error: Unauthorized for url: https://api.electricitymaps.com/v3/carbon-intensity/latest?zone=DE",
-      "checked_at": "2026-12-31T23:00:07Z"
+      "checked_at": "2027-01-01T04:52:07Z"
     },
     {
       "id": "nrel",
       "domain": "energy",
       "status": "down",
-      "latency_ms": 11,
+      "latency_ms": 31,
       "message": "NREL API request failed: HTTPSConnectionPool(host='developer.nrel.gov', port=443): Max retries exceeded with url: /api/solar/solar_resource/v1.json?api_key=rEGKGhV2wGBueJbA6BnXlWchg7KtlfwSawnUZ9I3&lat=40.0&lon=-105.0 (Caused by NameResolutionError(\"HTTPSConnection(host='developer.nrel.gov', port=443): Failed to resolve 'developer.nrel.gov' ([Errno -5] No address associated with hostname)\"))",
-      "checked_at": "2026-12-31T23:00:07Z"
+      "checked_at": "2027-01-01T04:52:08Z"
     },
     {
       "id": "open_meteo_weather",
       "domain": "climate",
       "status": "healthy",
-      "latency_ms": 72,
+      "latency_ms": 122,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:07Z"
+      "checked_at": "2027-01-01T04:52:08Z"
     },
     {
       "id": "open_meteo_climate",
       "domain": "climate",
       "status": "healthy",
-      "latency_ms": 617,
+      "latency_ms": 414,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:07Z"
+      "checked_at": "2027-01-01T04:52:08Z"
     },
     {
       "id": "noaa_ghg",
       "domain": "climate",
-      "status": "healthy",
-      "latency_ms": 7516,
-      "message": "OK",
-      "checked_at": "2026-12-31T23:00:08Z"
+      "status": "down",
+      "latency_ms": 228,
+      "message": "noaa_ghg: API request failed - ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "checked_at": "2027-01-01T04:52:08Z"
     },
     {
       "id": "world_bank_climate",
       "domain": "climate",
-      "status": "healthy",
-      "latency_ms": 101,
-      "message": "OK",
-      "checked_at": "2026-12-31T23:00:15Z"
+      "status": "down",
+      "latency_ms": 30071,
+      "message": "world_bank_climate: API request failed - HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)",
+      "checked_at": "2027-01-01T04:52:08Z"
     },
     {
       "id": "noaa_cdo",
       "domain": "climate",
       "status": "healthy",
-      "latency_ms": 3563,
+      "latency_ms": 3532,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:16Z"
+      "checked_at": "2027-01-01T04:52:38Z"
     },
     {
       "id": "copernicus_cds",
       "domain": "climate",
       "status": "healthy",
-      "latency_ms": 2843,
+      "latency_ms": 1341,
       "message": "CDS API reachable (HTTP 202)",
-      "checked_at": "2026-12-31T23:00:19Z"
+      "checked_at": "2027-01-01T04:52:42Z"
     },
     {
       "id": "open_meteo_air_quality",
       "domain": "environment",
       "status": "healthy",
-      "latency_ms": 617,
+      "latency_ms": 440,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:22Z"
+      "checked_at": "2027-01-01T04:52:43Z"
     },
     {
       "id": "epa_envirofacts",
       "domain": "environment",
       "status": "healthy",
-      "latency_ms": 1087,
+      "latency_ms": 644,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:23Z"
+      "checked_at": "2027-01-01T04:52:44Z"
     },
     {
       "id": "epa_water_quality",
       "domain": "environment",
       "status": "down",
-      "latency_ms": 696,
+      "latency_ms": 462,
       "message": "epa_water_quality: API request failed - 400 Client Error: Bad Request for url: https://www.waterqualitydata.us/data/Result/search?statecode=US%3A06&characteristicName=Dissolved+oxygen&mimeType=csv&sorted=no&zip=no",
-      "checked_at": "2026-12-31T23:00:24Z"
+      "checked_at": "2027-01-01T04:52:44Z"
     },
     {
       "id": "emissions_api",
       "domain": "environment",
       "status": "down",
-      "latency_ms": 21,
+      "latency_ms": 35,
       "message": "emissions_api: API request failed - HTTPSConnectionPool(host='api.v2.emissions-api.org', port=443): Max retries exceeded with url: /api/v2/carbonmonoxide/geo.json?limit=1 (Caused by NameResolutionError(\"HTTPSConnection(host='api.v2.emissions-api.org', port=443): Failed to resolve 'api.v2.emissions-api.org' ([Errno -2] Name or service not known)\"))",
-      "checked_at": "2026-12-31T23:00:24Z"
+      "checked_at": "2027-01-01T04:52:45Z"
     },
     {
       "id": "openaq",
       "domain": "environment",
       "status": "healthy",
-      "latency_ms": 293,
+      "latency_ms": 171,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:24Z"
+      "checked_at": "2027-01-01T04:52:45Z"
     },
     {
       "id": "aqicn",
       "domain": "environment",
       "status": "healthy",
-      "latency_ms": 775,
+      "latency_ms": 1154,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:25Z"
+      "checked_at": "2027-01-01T04:52:45Z"
     },
     {
       "id": "global_forest_watch",
@@ -163,87 +163,87 @@
       "status": "down",
       "latency_ms": 0,
       "message": "global_forest_watch: GLOBAL_FOREST_WATCH_API_KEY not configured",
-      "checked_at": "2026-12-31T23:00:25Z"
+      "checked_at": "2027-01-01T04:52:46Z"
     },
     {
       "id": "faostat",
       "domain": "agriculture",
       "status": "down",
-      "latency_ms": 27577,
+      "latency_ms": 27440,
       "message": "FAOSTAT API request failed for domain 'QCL': 521 Server Error: <none> for url: https://fenixservices.fao.org/faostat/api/v1/en/data/QCL?area_code=5000&year=2022",
-      "checked_at": "2026-12-31T23:00:25Z"
+      "checked_at": "2027-01-01T04:52:46Z"
     },
     {
       "id": "eu_agri_food",
       "domain": "agriculture",
       "status": "healthy",
-      "latency_ms": 495,
+      "latency_ms": 453,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:53Z"
+      "checked_at": "2027-01-01T04:53:14Z"
     },
     {
       "id": "usda_nass",
       "domain": "agriculture",
-      "status": "healthy",
-      "latency_ms": 3836,
-      "message": "OK",
-      "checked_at": "2026-12-31T23:00:53Z"
+      "status": "down",
+      "latency_ms": 190,
+      "message": "USDA NASS API request failed: 403 Client Error: Forbidden for url: https://quickstats.nass.usda.gov/api/api_GET/?key=8F2AB3B0-573B-3E13-B397-7190F5A90C98&format=JSON&commodity_desc=CORN&year=2022&state_name=IOWA",
+      "checked_at": "2027-01-01T04:53:14Z"
     },
     {
       "id": "gbif",
       "domain": "agriculture",
       "status": "healthy",
-      "latency_ms": 645,
+      "latency_ms": 556,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:57Z"
+      "checked_at": "2027-01-01T04:53:14Z"
     },
     {
       "id": "owid_carbon",
       "domain": "carbon",
       "status": "healthy",
-      "latency_ms": 2233,
+      "latency_ms": 1780,
       "message": "OK",
-      "checked_at": "2026-12-31T23:00:58Z"
+      "checked_at": "2027-01-01T04:53:15Z"
     },
     {
       "id": "climate_watch",
       "domain": "carbon",
       "status": "healthy",
-      "latency_ms": 591,
+      "latency_ms": 379,
       "message": "OK",
-      "checked_at": "2026-12-31T23:01:00Z"
+      "checked_at": "2027-01-01T04:53:17Z"
     },
     {
       "id": "open_climate_data",
       "domain": "carbon",
       "status": "down",
-      "latency_ms": 129,
+      "latency_ms": 113,
       "message": "Open Climate Data download failed for 'global-carbon-budget': 404 Client Error: Not Found for url: https://raw.githubusercontent.com/openclimatedata/global-carbon-budget/main/data/global-carbon-budget.csv",
-      "checked_at": "2026-12-31T23:01:01Z"
+      "checked_at": "2027-01-01T04:53:17Z"
     },
     {
       "id": "climate_trace",
       "domain": "carbon",
       "status": "healthy",
-      "latency_ms": 252,
+      "latency_ms": 134,
       "message": "OK",
-      "checked_at": "2026-12-31T23:01:01Z"
+      "checked_at": "2027-01-01T04:53:17Z"
     },
     {
       "id": "climatiq",
       "domain": "carbon",
       "status": "healthy",
-      "latency_ms": 595,
+      "latency_ms": 461,
       "message": "OK",
-      "checked_at": "2026-12-31T23:01:01Z"
+      "checked_at": "2027-01-01T04:53:17Z"
     },
     {
       "id": "open_charge_map",
       "domain": "transport",
       "status": "healthy",
-      "latency_ms": 789,
+      "latency_ms": 329,
       "message": "OK",
-      "checked_at": "2026-12-31T23:01:02Z"
+      "checked_at": "2027-01-01T04:53:18Z"
     },
     {
       "id": "nrel_alt_fuel",
@@ -251,7 +251,7 @@
       "status": "down",
       "latency_ms": 29,
       "message": "NREL Alt Fuel API request failed: HTTPSConnectionPool(host='developer.nrel.gov', port=443): Max retries exceeded with url: /api/alt-fuel-stations/v1.json?api_key=rEGKGhV2wGBueJbA6BnXlWchg7KtlfwSawnUZ9I3&fuel_type=ELEC&state=CA&limit=1 (Caused by NameResolutionError(\"HTTPSConnection(host='developer.nrel.gov', port=443): Failed to resolve 'developer.nrel.gov' ([Errno -5] No address associated with hostname)\"))",
-      "checked_at": "2026-12-31T23:01:03Z"
+      "checked_at": "2027-01-01T04:53:18Z"
     }
   ]
 }
