@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:42:26.600146Z",
+  "updated_at": "2027-01-02T13:16:02.308889Z",
   "domains": {
     "energy": {
       "record_count": 5796,
@@ -12,30 +12,30 @@
       ],
       "kpis": {
         "shortwave_radiation": {
-          "latest": 1.0,
-          "mean": 76.89285714285714,
+          "latest": 2.0,
+          "mean": 79.96428571428571,
           "min": 0.0,
           "max": 668.0,
           "count": 336
         },
         "direct_radiation": {
-          "latest": 0.0,
-          "mean": 31.074404761904763,
+          "latest": 1.0,
+          "mean": 34.61011904761905,
           "min": 0.0,
           "max": 573.0,
           "count": 336
         },
         "diffuse_radiation": {
           "latest": 1.0,
-          "mean": 45.81845238095238,
+          "mean": 45.354166666666664,
           "min": 0.0,
-          "max": 288.0,
+          "max": 281.0,
           "count": 336
         },
         "temperature_2m": {
-          "latest": 10.4,
-          "mean": 14.461011904761904,
-          "min": 8.4,
+          "latest": 15.0,
+          "mean": 14.294642857142858,
+          "min": 8.2,
           "max": 25.3,
           "count": 336
         },
@@ -54,10 +54,10 @@
           "count": 366
         },
         "intensity_forecast": {
-          "latest": 113.0,
-          "mean": 113.0,
-          "min": 113.0,
-          "max": 113.0,
+          "latest": 91.0,
+          "mean": 91.0,
+          "min": 91.0,
+          "max": 91.0,
           "count": 1
         },
         "DE_load_actual_entsoe_transparency": {
@@ -94,7 +94,7 @@
       "kpis": {
         "precipitation": {
           "latest": 0.0,
-          "mean": 5.786885673197914,
+          "mean": 5.786714902031277,
           "min": 0.0,
           "max": 578.23,
           "count": 11126
@@ -139,45 +139,45 @@
       ],
       "kpis": {
         "pm2_5": {
-          "latest": 14.1,
-          "mean": 20.361157024793386,
-          "min": 9.8,
-          "max": 33.2,
+          "latest": 27.1,
+          "mean": 23.63471074380165,
+          "min": 13.5,
+          "max": 43.8,
           "count": 121
         },
         "pm10": {
-          "latest": 37.0,
-          "mean": 26.772131147540986,
-          "min": 13.2,
-          "max": 45.6,
+          "latest": 53.0,
+          "mean": 30.578688524590167,
+          "min": 18.3,
+          "max": 54.9,
           "count": 122
         },
         "co": {
-          "latest": 4.6,
-          "mean": 329.0073770491803,
-          "min": 4.6,
-          "max": 958.0,
+          "latest": 5.5,
+          "mean": 343.2811475409836,
+          "min": 5.5,
+          "max": 700.0,
           "count": 122
         },
         "no2": {
-          "latest": 3.7,
-          "mean": 16.231967213114753,
-          "min": 3.1,
-          "max": 45.3,
+          "latest": 13.8,
+          "mean": 16.45,
+          "min": 3.5,
+          "max": 42.3,
           "count": 122
         },
         "o3": {
-          "latest": 26.9,
-          "mean": 75.41721311475409,
-          "min": 26.9,
+          "latest": 17.9,
+          "mean": 75.81065573770492,
+          "min": 17.9,
           "max": 101.0,
           "count": 122
         },
         "aqi": {
-          "latest": 38.0,
-          "mean": 43.040983606557376,
-          "min": 35.0,
-          "max": 52.0,
+          "latest": 78.0,
+          "mean": 45.131147540983605,
+          "min": 37.0,
+          "max": 78.0,
           "count": 122
         }
       }
